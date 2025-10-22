@@ -1,0 +1,1 @@
+document.querySelector('.current-time').innerText = new Date().toLocaleTimeString()
