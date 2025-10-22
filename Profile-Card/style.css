@@ -1,0 +1,142 @@
+/* ==== General Reset ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ==== Page Setup ==== */
+body {
+  background-color: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ==== Profile Card ==== */
+article[data-testid="test-profile-card"] {
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 800px;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: auto auto auto;
+  gap: 1.5rem;
+}
+
+/* ==== Left Section ==== */
+.flex-settings {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.profile-pics {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #0077ff;
+  object-fit: cover;
+  box-shadow: 0 0 10px rgba(0, 119, 255, 0.2);
+}
+
+.current-time {
+  background-color: #0077ff;
+  color: #fff;
+  padding: 0.3rem 0.8rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.div-one {
+    display: flex;
+    grid-column: 1 / 3;
+    gap: 10;
+}
+/* ==== Right Section ==== */
+.fullname {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  margin-bottom: 0.8rem;
+}
+
+.bio {
+  line-height: 1.5;
+  font-size: 0.95rem;
+  color: #555;
+  text-align: justify;
+}
+
+/* ==== Hobbies and Dislikes ==== */
+.hobbies_dislikes {
+  grid-column: 1 / 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.hobbies_dislikes section {
+  background-color: #f0f4f9;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.hobbies_dislikes h3 {
+  color: #0077ff;
+  margin-bottom: 0.5rem;
+}
+
+.hobbies_dislikes ul {
+  list-style: none;
+}
+
+.hobbies_dislikes li {
+  padding: 0.3rem 0;
+  color: #333;
+}
+
+/* ==== Social Media ==== */
+nav[data-testid="test-user-social-links"] {
+  grid-column: 1 / 3;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+nav a img {
+  width: 30px;
+  margin: 0 10px;
+  transition: transform 0.3s;
+}
+
+nav a img:hover {
+  transform: scale(1.1);
+}
+
+/* ==== Responsive Design ==== */
+@media (max-width: 768px) {
+  article[data-testid="test-profile-card"] {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .flex-settings {
+    order: -1;
+  }
+
+  .bio {
+    text-align: center;
+  }
+
+  .hobbies_dislikes {
+    grid-template-columns: 1fr;
+  }
+}

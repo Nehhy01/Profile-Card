@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Profile card</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <article data-testid="test-profile-card">
+      <div class="div-one">
+          
+          <div class="flex-settings">
+              <figure>
+                  <img src="./backg.jpg" class="profile-pics" alt="profile-photo" data-testid="test-user-avatar" />
+                  <!-- <figcaption>This is the Avatar of Ola Nehemiah</figcaption> -->
+                </figure>            
+                <p data-testid="test-user-time" class="current-time">10:45PM </p>
+                
+          </div>
+
+          <div>
+              <h2 data-testid="test-user-name" class="fullname" aria-label="Ola-Nehemiah is my name.">
+              OLA NEHEMIAH </h2>
+            </h2>
+            
+            <p class="bio" data-testid="test-user-bio">
+                My name is Ola Nehemiah, Lorem ipsum dolor sit amet consectetur,
+                adipisicing elit. Unde id incidunt laborum nam maiores distinctio itaque
+                velit beatae error dolores saepe obcaecati excepturi, iure laboriosam
+                praesentium libero numquam, odit quisquam!
+            </p>
+        </div>
+      </div>
+
+      <div class="hobbies_dislikes">
+          <section data-testid="test-user-hobbies">
+            <h3>Hobbies</h3>
+            <ul>
+              <li>Reading</li>
+              <li>Traveling</li>
+              <li>Coding</li>
+            </ul>
+          </section>
+          <section data-testid="test-user-dislikes">
+            <h3>Dislikes</h3>
+            <ul>
+              <li>Spicy food</li>
+              <li>Long meetings</li>
+              <li>Traffic jams</li>
+            </ul>
+          </section>
+      </div>
+
+      
+      <nav data-testid="test-user-social-links">
+        <a href="#" aria-label="Link to Twitter profile">
+          <img src="" alt="Twitter logo" />
+        </a>
+      </nav>
+    </article>
+  </body>
+</html>
